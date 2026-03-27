@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SEO Dashboard</title>
+    <link rel="stylesheet" href="./src/css/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Dashboard SEO personnel</p>
+          <h1>Vue rapide de la semaine</h1>
+          <p class="hero-copy">
+            Une base frontend legere pour suivre les priorites SEO avant
+            l'integration Search Console.
+          </p>
+        </div>
+        <div class="hero-badge">
+          <span>Mode</span>
+          <strong>Mock data</strong>
+        </div>
+      </header>
+
+      <section class="auth-bar" aria-label="Connexion Google">
+        <div>
+          <p class="auth-bar__label">Google Search Console</p>
+          <p id="auth-status" class="auth-bar__status">Non connecte</p>
+        </div>
+        <a class="auth-button" href="/api/auth/login">Se connecter avec Google</a>
+      </section>
+
+      <main id="app" class="dashboard" aria-live="polite"></main>
+    </div>
+
+    <script type="module" src="./src/js/main.js"></script>
+  </body>
+</html>
